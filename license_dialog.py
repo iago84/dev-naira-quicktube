@@ -107,7 +107,7 @@ class LicenseDialog(QDialog):
 
     def _on_key_changed(self, text: str):
         key = text.strip().upper().replace("-", "")
-        self.ok_btn.setEnabled(len(key) == 16)
+        self.ok_btn.setEnabled(len(key) >= 10)
 
     def _on_activate(self):
         key = self.key_edit.text().strip().upper()
